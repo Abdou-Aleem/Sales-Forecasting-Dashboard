@@ -43,7 +43,7 @@ Key preprocessing steps:
 
 ---
 
-## 🤖 Model Building & Evaluation
+##  Model Building & Evaluation
 
 ### Models Tried:
 - **XGBoost Regressor**
@@ -70,7 +70,7 @@ GradientBoostingRegressor(
 
 ---
 
-## 🔮 Forecasting Approach
+##  Forecasting Approach
 
 - Recursive multi-step forecasting using the last 3 months of data and rolling mean
 - Forecast horizon: Configurable (1 to 12 months)
@@ -81,15 +81,15 @@ GradientBoostingRegressor(
 ## 📊 Dashboard Features
 
 ### Tabs:
-- **📈 Sales Analysis**
+- ** Sales Analysis**
   - Monthly revenue trends
   - Category-wise and payment method-wise revenue
   - Day-of-week patterns
-- **🔮 Forecasting**
+- ** Forecasting**
   - Model performance
   - Forecasted future revenue
   - Month-on-month prediction details
-- **📊 Advanced Metrics**
+- ** Advanced Metrics**
   - Monthly growth rate
   - Heatmap of sales by month and year
   - Sales by location
@@ -106,47 +106,11 @@ GradientBoostingRegressor(
 
 ---
 
-## 🚀 How to Run
-
-1. Clone this repository:
-
-```bash
-git clone https://github.com/mvharsh/reliance-trends-sales-dashboard.git
-cd reliance-trends-sales-dashboard
-```
-
-2. Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-3. Place your dataset (`Reliance_Trends_Madurai_Preprocessed.csv`) in the project folder.
-
-4. Run the app:
-
-```bash
-streamlit run app.py
-```
-
----
 
 ## 📦 Dependencies
-
-See `requirements.txt` for a full list. Key packages include:
 
 - `pandas`, `numpy`
 - `scikit-learn`, `xgboost`
 - `streamlit`
 - `plotly`, `matplotlib`
 
----
-## 📊 Dashboard (Deployed in Streamlit) 
-
-https://reliance-trends-forecasting-dashboard.streamlit.app/
-
----
-
-## 🔗 Blog Link 
-
-https://medium.com/@harshinivivekm/sales-overview-dashboard-28f88eb1cbb1
